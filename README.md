@@ -15,6 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.29
+
+- Avatar error at 100 ms RTT and 5% loss is back to 0.04 m. A 36-cell lag sweep now fails if any RTT, loss or jitter cell regresses.
+- A guest spend that the host has not acknowledged is saved and replayed once after a host quit or host change. Replaying the same spend does not charge twice.
+- Fishing binds only verified scene names: Fishtrap, Onki, onki, vapa and OdotusMato. The computer fish game stays excluded. Unverified rod names stay unbound.
+- Worst frames now write to `%LOCALAPPDATA%\ZipMP\perf.log` with the GC count and whether the spike came from binding, snapshot apply or rejoin. Graphics settings stay untouched.
+- Everyone needs **0.9.29** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.28
 
 - Remote players stay closer under lag. At 200 ms RTT and 8% packet loss, avatar error is now 0.08 m, down from 0.48 m, with upload still under 50 KB/s.
@@ -52,7 +60,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.28**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.29**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
