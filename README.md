@@ -15,10 +15,18 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.27
+
+- Guest join and rejoin now spread world binding, snapshot apply and save wake-up across frames, so the host stays smooth instead of hitching.
+- The standalone loader shows live status, version and conflict warnings, copies LAN IP and code in one click, reports update download progress, and can export diagnostics without opening the game.
+- Live scene lookup now finds nested fishing, pub and garage objects, including inactive ones that are not scene roots.
+- Driving and remote players were rechecked at 100 ms and 200 ms simulated lag with packet loss.
+- Everyone needs **0.9.27** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.26
 
 - ZIP MP is now a standalone loader window. Host Steam, join Steam, host LAN and join LAN from that window, then launch the game.
-- The in-game F8 lobby popup is gone. After you load the co-op save, the game follows the choice you made in the loader.
+- After you load the co-op save, the game follows the choice you made in the loader.
 - Signed automatic updates still run inside the loader, so you keep using the same shortcut.
 - Everyone needs **0.9.26** for this release. If you already have the loader, close the game and reopen it to update automatically.
 
@@ -35,8 +43,8 @@
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
-4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code shown in the loader.
-5. Wait until the loader says **Ready**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
+5. Wait until the loader says **Ready** and shows **v0.9.27**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
@@ -72,7 +80,7 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 - If distant objects behave incorrectly, turn off **Far object sleep** and compare the same route. If physics differs, try matching mod lists and removing other physics optimizers.
 - Story triggers, individual payouts, AI decisions and third-party mod items can differ. Let the host handle irreversible mission steps. Stop before saving if worlds disagree.
 - For a connection issue, check Steam sign-in, matching versions and any other multiplayer preloader. For a missing object, compare `%LOCALAPPDATA%\ZipMP\bindings.log` on both PCs.
-- For a bug report, enable **F10**, reproduce the problem, then press **F11** on each PC. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
+- For a bug report, enable **F10**, reproduce the problem, then press **F11** in the game or **Diagnostics** in the loader. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
 
 ## Verification
 
