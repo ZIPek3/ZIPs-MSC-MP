@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.31
+
+- Dead names `DatabaseTuning`, `BatteryTerminal`, `BodyHood`, `BodyBootlid`, `PlayerSleep`, `LightsSelection` and `WipersOn` are gone from the bind lists. Tuning, battery terminals, hood, bootlid, sleep, lights and wipers use the verified live names.
+- If MOP is installed, ZIP MP leaves MOP-slept objects alone unless a remote player is using them.
+- Passenger view of a remote-driven car uses a longer display delay, and steering plus suspension blend instead of snapping. Two driven cars keep their owners on contact.
+- The host co-op save is backed up inside `%LOCALAPPDATA%\ZipMP\Backups` before each session. Guest writes stay in scratch storage.
+- The loader **Create report** button zips `perf.log` and the other diagnostics, with Steam IDs and personal paths removed.
+- Everyone needs **0.9.31** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.30
 
 - Scene lookup now walks nested paths such as `MAP/SUN`, binds the verified Satsuma fusebox names, and uses `PlayerSleeps` for the local sleep flag.
@@ -69,7 +78,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.30**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.31**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
@@ -105,7 +114,7 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 - If distant objects behave incorrectly, turn off **Far object sleep** and compare the same route. If physics differs, try matching mod lists and removing other physics optimizers.
 - Story triggers, individual payouts, AI decisions and third-party mod items can differ. Let the host handle irreversible mission steps. Stop before saving if worlds disagree.
 - For a connection issue, start Steam and sign in, match versions, and disable any other multiplayer preloader. LAN host needs UDP port 28761 allowed on private networks. If the loader cannot find the game, pick the Steam library folder that contains `mysummercar.exe`. For a missing object, compare `%LOCALAPPDATA%\ZipMP\bindings.log` on both PCs.
-- For a bug report, enable **F10**, reproduce the problem, then press **F11** in the game or **Diagnostics** in the loader. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
+- For a bug report, enable **F10**, reproduce the problem, then press **F11** in the game or **Create report** in the loader. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
 
 ## Verification
 
