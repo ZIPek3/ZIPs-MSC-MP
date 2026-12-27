@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.30
+
+- Scene lookup now walks nested paths such as `MAP/SUN`, binds the verified Satsuma fusebox names, and uses `PlayerSleeps` for the local sleep flag.
+- Hood and bootlid sync follow the live `MetalHood`, `MetalBootlid`, `CarHood` and `CarBootlid` names. `BodyHood` and `BodyBootlid` are absent from this install.
+- A 4-player chaos suite covers different vehicles, seat swaps, item handoffs, simultaneous Teimo spends, host migration and two guests rejoining under 150 ms RTT, 5% loss and jitter.
+- Headless send, avatar, wallet and far-sleep hooks stay at 0 B after warmup. Snapshot apply worst time is 0.032 ms.
+- The loader can start Steam if it is not open yet, keeps a cached build when GitHub is offline or rate-limited, retries a locked `ZipMP.dll` replace, and tells players to reopen the loader after a version mismatch.
+- Everyone needs **0.9.30** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.29
 
 - Avatar error at 100 ms RTT and 5% loss is back to 0.04 m. A 36-cell lag sweep now fails if any RTT, loss or jitter cell regresses.
@@ -60,7 +69,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.29**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.30**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
