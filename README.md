@@ -15,13 +15,13 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.23
+## What's new in v0.9.24
 
-- The launcher checks for signed updates on startup. Keep using the same launcher, even offline.
-- Satsuma left, right and hazard switches travel together so a dropped update cannot leave half a switch change.
-- Moving vehicles and loose items stay awake. Stationary police updates use less bandwidth.
-- Save verification runs in the background. Guest writes stay separate through disconnects. Blank mesh saves are skipped during shutdown.
-- Frame diagnostics include 1% lows, frame times and garbage collections. Test runs use a separate profile.
+- Friends in three- and four-player sessions can see each other move, sit and hold items. Rejoining replaces the old avatar.
+- Fixed a bug that could freeze guest-driven cars after a few updates. Parked cars can change drivers again, even if the previous driver's release message was lost.
+- Vehicle updates now use the last position both players acknowledged. Loose items resume physics after a gap in updates.
+- The mod samples each avatar once per frame and skips searches for empty hands. The player count updates when someone leaves.
+- Everyone needs **0.9.24** for this release. If you have the 0.9.23 launcher, close the game and reopen the launcher to update automatically.
 
 ## Getting started
 
@@ -33,7 +33,7 @@
 
 ## Automatic updates
 
-Moving from an older release? Download this launcher once. Future compatible updates load from this repository's latest stable release. Pressing **Play** during a check queues launch. The launcher verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. Setup installs the matching mod in **Mods** when you press **Play**.
+Using 0.9.22 or earlier? Download this launcher once. Future compatible updates load from this repository's latest stable release. Pressing **Play** during a check queues launch. The launcher verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. Setup installs the matching mod in **Mods** when you press **Play**.
 
 If GitHub is unavailable, the launcher uses its verified cache or bundled build. If a newer DLL is already installed, reconnect instead of downgrading. Close and reopen the launcher on every PC after an update. The update signature is separate from Windows publisher certification. The Setup EXE has no Windows Authenticode certificate.
 
