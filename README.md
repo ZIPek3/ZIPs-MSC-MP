@@ -15,13 +15,13 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.24
+## What's new in v0.9.25
 
-- Friends in three- and four-player sessions can see each other move, sit and hold items. Rejoining replaces the old avatar.
-- Fixed a bug that could freeze guest-driven cars after a few updates. Parked cars can change drivers again, even if the previous driver's release message was lost.
-- Vehicle updates now use the last position both players acknowledged. Loose items resume physics after a gap in updates.
-- The mod samples each avatar once per frame and skips searches for empty hands. The player count updates when someone leaves.
-- Everyone needs **0.9.24** for this release. If you have the 0.9.23 launcher, close the game and reopen the launcher to update automatically.
+- A LAN host now keeps the session open when a friend leaves, so that friend can rejoin with the same code.
+- Live scene checks bound the Satsuma handbrake lever, wiper switch, ignition, fuel, coolant, battery and sauna heat from the names the running game actually uses.
+- Drive corrections at 100–200 ms stay small and gradual. A returning guest no longer depends on the host closing the lobby first.
+- Cheat menus, leftover WreckMP files and content mods now show a clear startup warning. A failed mod replace restores the previous DLL.
+- Everyone needs **0.9.25** for this release. If you already have the launcher, close the game and reopen it to update automatically.
 
 ## Getting started
 
