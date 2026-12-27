@@ -1,99 +1,77 @@
-﻿<h1 align="center">ZIP's MSC MP</h1>
+<h1 align="center">ZIP's MSC MP</h1>
 
 <p align="center">
-  Build the Satsuma, take a friend for a drive and share a save in My Summer Car.<br>
-  Two-player co-op for Windows over Steam or a private LAN.
+  Build the Satsuma together, split the driving and share a world.<br>
+  Experimental co-op for 2–4 players on Windows · Steam and LAN
 </p>
 
 <p align="center">
-  <a href="https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe"><strong>Download Setup for Windows</strong></a>
+  <a href="https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe"><strong>Download the Windows launcher</strong></a>
   &nbsp; · &nbsp; <a href="#getting-started">Getting started</a>
   &nbsp; · &nbsp; <a href="#controls">Controls</a>
   &nbsp; · &nbsp; <a href="https://github.com/ZIPek3/ZIPs-MSC-MP/issues">Report a problem</a>
 </p>
 
 > [!IMPORTANT]
-> **Experimental release.** Use matching copies of a spare save. World changes can persist after disconnect. Two-PC gameplay, frame rate and Steam connectivity still need live testing.
+> Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in [v0.5.0](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/tag/v0.5.0)
+## What's new in v0.9.23
 
-- **Shopping together.** New purchases can appear on both PCs. Bag contents update as you unpack them. The mod recognizes 44 item, spray can and bag spawners.
-- **Dents and repairs.** The driver shares changes to matching Satsuma body panels. The host takes over when the car is parked.
-- **Job progress.** More phone requests, delivery markers, farm jobs, repair orders and rally results carry over to your friend.
-- **Save import.** Open Setup to import a checkpoint from your host. Setup backs up the files it replaces.
+- The launcher checks for signed updates on startup. Keep using the same launcher, even offline.
+- Satsuma left, right and hazard switches travel together so a dropped update cannot leave half a switch change.
+- Moving vehicles and loose items stay awake. Stationary police updates use less bandwidth.
+- Save verification runs in the background. Guest writes stay separate through disconnects. Blank mesh saves are skipped during shutdown.
+- Frame diagnostics include 1% lows, frame times and garbage collections. Test runs use a separate profile.
 
 ## Getting started
 
-1. Both players need **My Summer Car on Steam**, **MSCLoader** and the **same ZIP's MSC MP version**. This build targets MSCLoader 1.4.2.410. Disable other multiplayer mods.
-2. Close the game. Download [ZIPs-MSC-MP-Setup.exe](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) on each PC. Check the game folder and active MSCLoader `Mods` folder, then select **Install mod**.
-3. Start the game through Steam. Load matching saves, stand on foot with empty hands and press **F8**. For your first connection, both players can press **5** to turn off world sharing.
-4. Choose Steam or LAN below. Share the eight-digit code privately. Once connected, press **F8** again to hide the panel.
+1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
+2. Close the game. [Download Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it and click **Play**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
+3. Load a matching co-op save. Open **F8** and check everyone has the same ZIP MP version.
+4. Choose **Host + invite**. Friends accept the Steam invite or open **Steam lobbies**. For LAN, use **3** to host and **4** to join with the host's local IPv4 address and eight-digit code.
+5. Wait for **Ready**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
-### Invite a Steam friend
+## Automatic updates
 
-| Host | Guest |
-| --- | --- |
-| Press **1**. Select your friend with **↑** or **↓** and press **Enter**. Send them the code. | Press **2**. Select the host and press **Enter**. Type the code and press **Enter** again. |
+Moving from an older release? Download this launcher once. Future compatible updates load from this repository's latest stable release. Pressing **Play** during a check queues launch. The launcher verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. Setup installs the matching mod in **Mods** when you press **Play**.
 
-### Play on a private LAN
-
-| Host | Guest |
-| --- | --- |
-| Press **3**. Share the private IPv4 address shown in the panel and the code. | Press **4**. Enter the host's IPv4 address, press **Enter**, then enter the code and press **Enter**. |
-
-LAN traffic uses unencrypted UDP on port 28761. Keep it on a trusted private network. Avoid public port forwarding.
+If GitHub is unavailable, the launcher uses its verified cache or bundled build. If a newer DLL is already installed, reconnect instead of downgrading. Close and reopen the launcher on every PC after an update. The update signature is separate from Windows publisher certification. The Setup EXE has no Windows Authenticode certificate.
 
 ## Controls
 
-Press **F8** to open the panel. Use the top number row.
-
 | Key | Action |
 | --- | --- |
-| **1 / 2** | Host or join through Steam. |
-| **3 / 4** | Host or join over LAN. |
-| **5** | Toggle world sharing before connecting. If either player turns it off, only player movement is shared during play. |
-| **6** | Ride or leave a supported vehicle. Stop first. The driver must be seated and the passenger must stand near the door with empty hands. |
-| **7** | Offer or accept the host's last disk save. Both players must press this once per transfer. |
-| **8** | Opt into a shared wallet before connecting. Both players must enable world sharing and shared money. |
-| **9** | Show connection statistics, detected game objects, pending changes and errors. |
-| **Delete** | Leave the session with the panel open. |
+| **F8** | Open or close multiplayer |
+| **1 / 2** | Host or join one Steam friend |
+| **3 / 4** | Host or join over LAN |
+| **6** | Ride or exit with the panel open. Stop near the passenger door first |
+| **H** | Offer or take an item at close range |
+| **Y / Enter / Esc** | Open chat, send or cancel |
+| **N** | Toggle nametags |
+| **V / B** | Hold for nearby speech or radio after enabling voice |
+| **F9** | Toggle network overlay |
+| **F10** | Toggle diagnostic logging |
+| **F11** | Export diagnostics |
+| **Delete** | Leave with the panel open |
 
-## Sharing a world
+## Save safety
 
-**World sharing starts on.** Drive, ride as a passenger, move loose items and work on supported parts, screws and wiring. Use one part or shopping bag at a time. Wait for purchases to finish and pending counts to reach zero before saving.
+The launcher copies available solo world files into `%LOCALAPPDATA%\ZipMP\Coop` on first use. Always start co-op through **Play**. The host controls the shared world and wallet. Each player's hunger, thirst and other needs stay local.
 
-**Money starts separate.** With shared money on, the guest takes the host's balance. Spending and earnings then affect both players. Saving can keep that balance after you disconnect.
+The host sends a checkpoint containing saved progress, items and vehicle damage. Guests receive it in `%LOCALAPPDATA%\ZipMP\Received`. To use that checkpoint, close the game and choose **Import save** in the launcher. Confirm the file and restart through **Play**. Import replaces the co-op world and backs up existing files in `%LOCALAPPDATA%\ZipMP\Backups`. Unsaved changes are absent from the checkpoint.
 
-**Let the host lead story missions.** Dialogue, endings, payouts and some intermediate steps still run locally. Existing bags, catalogue orders, some special parts and third-party mod items can differ between PCs. If your worlds disagree, stop before saving and compare the **F8 → 9** panels.
+Guest writes use scratch storage. After being a guest, return to the main menu before hosting your own persistent world. **Uninstall** removes the mod DLL and leaves saves intact.
 
-### Transfer a save
+## Performance and troubleshooting
 
-1. The host saves normally before sharing. Both players connect and press **F8 → 7**. Wait for delivery confirmation.
-2. The guest closes the game, opens **ZIPs-MSC-MP-Setup.exe** and selects **Import save...**. Choose the received `.zipmp` file and confirm replacement.
-3. Resolve any Steam Cloud conflict before loading the same checkpoint on both PCs.
+- **F8 → Performance** adjusts multiplayer features including send rate, sync range, distant object sleep and avatar detail. Your game graphics settings stay untouched.
+- If distant objects behave incorrectly, turn off **Far object sleep** and compare the same route. If physics differs, try matching mod lists and removing other physics optimizers.
+- Story triggers, individual payouts, AI decisions and third-party mod items can differ. Let the host handle irreversible mission steps. Stop before saving if worlds disagree.
+- For a connection issue, check Steam sign-in, matching versions and any other multiplayer preloader. For a missing object, compare `%LOCALAPPDATA%\ZipMP\bindings.log` on both PCs.
+- For a bug report, enable **F10**, reproduce the problem, then press **F11** on each PC. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
 
-A transfer includes the main save, player progress, items and vehicle mesh damage. Unsaved changes stay local. Only exchange saves with people you trust. Received files stay in `%LOCALAPPDATA%\ZipMP\Received`. Backups stay in `%LOCALAPPDATA%\ZipMP\Backups`.
+## Verification
 
-## Troubleshooting
+Single-PC checks cover local network sessions, simulated delay and packet loss, disconnects, scene fixtures, save routing, updater integrity and both package builds. Simulated sessions do not establish real driving FPS or guarantee desync-free play.
 
-| Problem | What to check |
-| --- | --- |
-| F8 does nothing | Load a save first. Confirm MSCLoader loaded `ZipMP.dll` from its active Mods folder. |
-| Friend missing | Start through Steam and make sure both friends appear online. |
-| Connection times out | Compare versions and create a fresh host code. On LAN, check the private IPv4 address and firewall settings. |
-| Only players move | Disconnect and enable world sharing on both PCs before reconnecting. |
-| Panels or items disagree | Compare saves and mods. Check **F8 → 9** for missing bindings or rejected updates. |
-
-Setup is unsigned. To check your download, compare the SHA-256 hash in the [release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest) with this PowerShell command in your download folder.
-
-```powershell
-Get-FileHash .\ZIPs-MSC-MP-Setup.exe -Algorithm SHA256
-```
-
-To uninstall, close the game and remove `ZipMP.dll` from the active Mods folder. Your saves and backups remain on disk.
-
-When [reporting a problem](https://github.com/ZIPek3/ZIPs-MSC-MP/issues), include the mod and loader versions, host or guest role, connection type and steps to reproduce. Hide invitation codes, IP addresses and personal details in screenshots.
-
----
-
-ZIP's MSC MP is an independent community mod. My Summer Car and MSCLoader are separate downloads. This project is unaffiliated with Amistech Games, Valve, WreckMP and MSCO.
+Free community mod. Requires your own copy of My Summer Car. Unaffiliated with Amistech Games, MSCO or WreckMP.
