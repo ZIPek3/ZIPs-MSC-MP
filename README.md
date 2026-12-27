@@ -15,6 +15,13 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.26
+
+- ZIP MP is now a standalone loader window. Host Steam, join Steam, host LAN and join LAN from that window, then launch the game.
+- The in-game F8 lobby popup is gone. After you load the co-op save, the game follows the choice you made in the loader.
+- Signed automatic updates still run inside the loader, so you keep using the same shortcut.
+- Everyone needs **0.9.26** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.25
 
 - A LAN host now keeps the session open when a friend leaves, so that friend can rejoin with the same code.
@@ -26,14 +33,14 @@
 ## Getting started
 
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
-2. Close the game. [Download Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it and click **Play**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
-3. Load a matching co-op save. Open **F8** and check everyone has the same ZIP MP version.
-4. Choose **Host + invite**. Friends accept the Steam invite or open **Steam lobbies**. For LAN, use **3** to host and **4** to join with the host's local IPv4 address and eight-digit code.
-5. Wait for **Ready**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
+3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
+4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code shown in the loader.
+5. Wait until the loader says **Ready**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
-Using 0.9.22 or earlier? Download this launcher once. Future compatible updates load from this repository's latest stable release. Pressing **Play** during a check queues launch. The launcher verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. Setup installs the matching mod in **Mods** when you press **Play**.
+Using 0.9.22 or earlier? Download this loader once. Future compatible updates load from this repository's latest stable release. Pressing **Launch** during a check queues launch. The loader verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. The loader installs the matching sync DLL when you press **Launch**.
 
 If GitHub is unavailable, the launcher uses its verified cache or bundled build. If a newer DLL is already installed, reconnect instead of downgrading. Close and reopen the launcher on every PC after an update. The update signature is separate from Windows publisher certification. The Setup EXE has no Windows Authenticode certificate.
 
@@ -41,10 +48,7 @@ If GitHub is unavailable, the launcher uses its verified cache or bundled build.
 
 | Key | Action |
 | --- | --- |
-| **F8** | Open or close multiplayer |
-| **1 / 2** | Host or join one Steam friend |
-| **3 / 4** | Host or join over LAN |
-| **6** | Ride or exit with the panel open. Stop near the passenger door first |
+| **6** | Ride or exit. Stop near the passenger door first |
 | **H** | Offer or take an item at close range |
 | **Y / Enter / Esc** | Open chat, send or cancel |
 | **N** | Toggle nametags |
@@ -64,7 +68,7 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 
 ## Performance and troubleshooting
 
-- **F8 → Performance** adjusts multiplayer features including send rate, sync range, distant object sleep and avatar detail. Your game graphics settings stay untouched.
+- Performance options stay in the mod settings file. Your game graphics settings stay untouched.
 - If distant objects behave incorrectly, turn off **Far object sleep** and compare the same route. If physics differs, try matching mod lists and removing other physics optimizers.
 - Story triggers, individual payouts, AI decisions and third-party mod items can differ. Let the host handle irreversible mission steps. Stop before saving if worlds disagree.
 - For a connection issue, check Steam sign-in, matching versions and any other multiplayer preloader. For a missing object, compare `%LOCALAPPDATA%\ZipMP\bindings.log` on both PCs.
