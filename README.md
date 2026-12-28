@@ -15,6 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.40
+
+- The 27 Dec live logs showed the held-item bind falling back from `ItemInHand` to `ItemPivot` after the first successful bind. A save reload now keeps `ItemInHand`. The only other log line was the existing cheat-money reject.
+- Two guest cars colliding or pushing at 150-300 ms RTT with loss keep their owners, stay under the launch clamp, and do not tunnel. A car hitting a walking player is clamped. Lag-sweep contact cases keep snaps at 0.
+- Version mismatch, mod-list mismatch, host quit mid-save, corrupt or wrong-signature updates, offline start and interrupted updates already fail with a clear message and roll back. Those paths stay covered by headless tests.
+- A 3-hour four-player soak with traffic, boats and a towed car stayed flat: memory growth 0 in the third hour, GC 0 per minute, 12 object ids, 14.84 KB/s, 1.29 ms, 57344 B.
+- Everyone needs **0.9.40** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.39
 
 - Turning highway traffic now follows the waypoint path instead of a straight line. After the same lag and 2 s stall, VICTRO live error went from 8.66 m to 1.33 m. Snaps stayed at 0 and jerk stayed at 0.48.
@@ -150,7 +158,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.39**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.40**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
