@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.36
+
+- A headless two-peer link now covers 150-300 ms latency, jitter, 2% loss, reordering and a 2 s stall. Straight driving, hard braking, drifting and a ramp jump went from 25 visible snaps to 0. Worst delayed position error went from 23.28 m to 5.28 m.
+- Two player cars can collide, push, tow with the rope, or ram a parked host car without swapping owners or launching a car. The first driver keeps the car.
+- After that stall, bolt, door, owner and car checksums converge without a full-world resync. Host upload stayed at 3.2 KB/s.
+- The loader names both ZIP MP builds and the mod set when a join is refused. A read-only scan of this install found 9 MSCLoader mods and no MOP. Unverified vehicle names still bind through fallbacks.
+- Killing the host mid-save or mid-migration leaves the live save and backup intact. Guests leave cleanly and do not apply a partial save.
+- Everyone needs **0.9.36** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.35
 
 - Packed 24-body four-player host upload went from 32.99 KB/s to 14.84 KB/s. Distance and view tiers, sleep packing and low-priority deltas keep the driven car updating on every guest.
@@ -114,7 +123,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.35**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.36**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
