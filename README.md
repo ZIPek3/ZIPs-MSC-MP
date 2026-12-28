@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.48
+
+- Dirt-road `FITTAN` now follows `TRAFFIC/Routes/DirtRoad` under lag. Live error went from 2.80 m to 0.00 m with snaps 0. Lake boat height error was 0.33 m with snaps 0.
+- Bus rides use verified `PlayerInBus`, with `InBus` and `PlayerStop` fallbacks. Hospital, taxi and ferry names are absent, so those moves stay local. Time, money and cars stay put.
+- Far-object sleep never sleeps a car. A car near any of 4 spread-out players stays awake. CullFar stayed at 0 B per frame.
+- If the host leaves or crashes, guests see a clear message, keep local state, write no half save, and can rejoin when the host returns.
+- Four-player upload stayed at 14.84 KB/s. Worst frame stayed inside the same 1.3 ms band with 57344 B GC.
+- Everyone needs **0.9.48** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.47
 
 - Shared sleep now waits until every player is asleep, or until the 20 s host timeout. Death, respawn and teleports keep time, money and car state.
@@ -221,7 +230,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.47**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.48**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
