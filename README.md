@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.34
+
+- Snapshot p99 is 0.067 ms after isolating OS scheduling noise. Settled apply stays at 0 B. The earlier 1.21 ms p99 was timer jitter, not GC or JIT.
+- Remote cars use velocity-aware Hermite blending, a display delay that follows measured jitter, and soft catch-up. Sharp turns, braking, handbrake turns, jumps and collisions stayed under 0.25 m at 150–300 ms jitter and 10% loss.
+- Host upload prefers nearby visible objects and still sends quantized deltas. Four-player host upload went from 20.18 KB/s to 17.40 KB/s, and the driven car still reached every guest.
+- The loader accepts paths with apostrophes, spaces and non-ASCII names, OneDrive Desktop and Documents folders, and reports a clear error for a read-only or locked Mods folder, a quarantined DLL, or a missing or different MSCLoader. A failed install leaves the previous DLL in place.
+- Nametags and chat use Steam names. Ping stays on screen. The host can `/kick` or `/ban`. `/watch` marks a player while you ride or walk.
+- Everyone needs **0.9.34** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.33
 
 - Vanilla My Summer Car has no fishing rod. The cottage trap spawns `pike(itemx)` at runtime, and those late fish now join the item stream. Computer `Onki` objects stay excluded.
@@ -96,7 +105,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.33**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.34**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
@@ -110,7 +119,7 @@ If GitHub is unavailable, the launcher uses its verified cache or bundled build.
 | --- | --- |
 | **6** | Ride or exit. Stop near the passenger door first |
 | **H** | Offer or take an item at close range |
-| **Y / Enter / Esc** | Open chat, send or cancel |
+| **Y / Enter / Esc** | Open chat, send or cancel. Host: `/kick id`, `/ban id`. Anyone: `/watch id` |
 | **N** | Toggle nametags |
 | **V / B** | Hold for nearby speech or radio after enabling voice |
 | **F9** | Toggle network overlay |
