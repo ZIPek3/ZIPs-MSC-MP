@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.38
+
+- Highway cars POLSA, VICTRO, LAMORE and TRUCK now run through the same 150-300 ms lag, loss and 2 s stall link as the bus. Guest snaps went from 23 to 0 and jerk from 49.10 to 0.52. A guest car that hits traffic keeps its driver, and the traffic car stays host-owned.
+- The 9 installed mods were scanned read-only. Each mod's scene additions keep vanilla object IDs. A rename fails safe with the object name in the message.
+- A guest driver hitting a host car or prop at 200 ms ping no longer rubber-bands or launches. Wheel, suspension, gear and rpm reconverge after a 2 s stall.
+- Four-player world, traffic and diag work stayed under 2 ms worst frame, with 61496 B GC after warmup. FindPath no longer rebuilds slash paths on every miss.
+- Hayosiko dash lights now sync from the verified `LOD/Dashboard/Knobs/Lights` `Selection` and `HighBeam` fields. Missing names stay local.
+- Everyone needs **0.9.38** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.37
 
 - After a 2 s stall, jump catch-up error went from 5.28 m to 1.48 m and drift rotation error went from 33° to 2.3°. Visible snaps stayed at 0 and jerk stayed at 0.25.
@@ -132,7 +141,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.37**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.38**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
