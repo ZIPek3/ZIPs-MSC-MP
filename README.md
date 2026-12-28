@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.43
+
+- Bad networks with 5-15% loss, 50-150 ms jitter, duplicates and a 3-8 s dropout keep car, avatar and world state. The sweep reported snaps 0, resyncs 0, a 25.62 KB/s spike and no teleport storm.
+- Car-vs-car contact under lag keeps one owner through pushing, towing, parked cars and traffic hits. Worst reported error was 0.00 m and 8.00 m/s.
+- A guest who leaves while driving, holding or sitting as passenger does not duplicate or vanish a car or item. The same guest id can rejoin. A host quit or crash tells the guest to return to the menu.
+- Interrupted downloads, bad signatures, tampered files, offline start, GitHub rate limits and rollback keep the last good launcher. A moved or missing game folder now names the problem on first run.
+- Four-player upload stayed at 14.84 KB/s. Worst frame stayed inside the same 1.3 ms band with 57344 B GC.
+- Everyone needs **0.9.43** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.42
 
 - A host hitch or 20-30 FPS drop no longer snaps guest cars, traffic or avatars. Network sends stay on a fixed tick with timestamps, and the lag sweep keeps hitch snaps at 0.
@@ -177,7 +186,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.42**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.43**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
