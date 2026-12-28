@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.37
+
+- After a 2 s stall, jump catch-up error went from 5.28 m to 1.48 m and drift rotation error went from 33° to 2.3°. Visible snaps stayed at 0 and jerk stayed at 0.25.
+- Guest buses and highway traffic now use the same lag simulator. Bus position error went from 11.00 m to 2.80 m, snaps stayed at 0, and packed four-player upload stayed at 14.84 KB/s.
+- Discovery, checksum and catch-up work is spread across frames. A 240-item four-player world stayed under 2 ms worst frame, with 57344 B GC after warmup.
+- Vanilla object IDs stayed the same after a mod added and reordered scene objects. A rename fails safe with a clear message. The read-only scan still sees the 9 installed mods.
+- **Create report** now records FPS, worst frame time, ping, snaps, desync heals and missing bindings. FRIEND-TEST.md is a short playtest script.
+- Everyone needs **0.9.37** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.36
 
 - A headless two-peer link now covers 150-300 ms latency, jitter, 2% loss, reordering and a 2 s stall. Straight driving, hard braking, drifting and a ramp jump went from 25 visible snaps to 0. Worst delayed position error went from 23.28 m to 5.28 m.
@@ -123,7 +132,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.36**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.37**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
