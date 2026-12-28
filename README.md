@@ -15,6 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.46
+
+- Bolt `Tightness`, Satsuma `KnobChoke` and `HoodLocking` now sync from verified names, with stage, `ChokeLevel` and `CarHood`/`MetalHood` fallbacks.
+- A late joiner gets a compressed world snapshot. The 320-field built-car pack went from 3208 B to 1780 B in 0.45 ms, with zero desync.
+- Bad signature, interrupted download and failed install still launch the previous signed version.
+- Four-player upload stayed at 14.84 KB/s. Worst frame stayed inside the same 1.3 ms band with 57344 B GC.
+- Everyone needs **0.9.46** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.45
 
 - Contact lag now predicts the non-owner car from measured delay and separates remote bodies while they touch. After catch-up the per-frame guest-vs-host error was 0.10 m and 0.00 m/s, with snaps 0.
@@ -204,7 +212,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.45**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.46**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
