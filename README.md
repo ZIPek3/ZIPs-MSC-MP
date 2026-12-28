@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.41
+
+- A guest riding at 150-300 ms with loss keeps the camera and seat locked to the car. Headless passenger jitter stayed 0.000 through bumps, braking and sharp turns.
+- World checksums now cover doors, bolts, items and cars separately. A mismatch resyncs only the drifted objects, with 0 B steady GC.
+- Satsuma `Electricity/SpeakerDash` and `SpeakerBass` `Volume` now sync from verified names. Missing names stay local.
+- LAN join failures now say when the IP is wrong, the host is not running, UDP 28761 is closed, or Windows Firewall blocked the socket. Hosting tries UPnP, then NAT-PMP, and the loader shows the Steam-invite fallback.
+- Four-player upload stayed at 14.84 KB/s. Worst frame stayed at 1.29 ms with 57344 B GC.
+- Everyone needs **0.9.41** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.40
 
 - The 27 Dec live logs showed the held-item bind falling back from `ItemInHand` to `ItemPivot` after the first successful bind. A save reload now keeps `ItemInHand`. The only other log line was the existing cheat-money reject.
@@ -158,7 +167,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.40**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.41**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
