@@ -15,6 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.50
+
+- Oil, coolant, brake and clutch fluid, fuel and wear send only when they change. A resent fuel update cannot consume the tank twice.
+- Remote avatars ease falls and show drunk sway and pass-out. The fall step under lag was 0.35 m.
+- A crash-detached part stays one copy, owned once, for a late joiner.
+- A partial launcher download is kept beside the signed cache and can be discarded without replacing it. The Copy button puts the host IP, port 28761 and LAN code on the clipboard.
+- Four-player upload stayed at 14.84 KB/s. Worst frame was 0.37 ms with 57344 B GC.
+- Everyone needs **0.9.50** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.49
 
 - Teimo bags, beer, sausages, fuel cans, money and bottle-side consumes now use host-authoritative idempotent ids. A resent buy or wallet ack cannot duplicate items or charge twice.
@@ -240,7 +249,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.49**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.50**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
