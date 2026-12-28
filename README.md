@@ -15,6 +15,16 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.42
+
+- A host hitch or 20-30 FPS drop no longer snaps guest cars, traffic or avatars. Network sends stay on a fixed tick with timestamps, and the lag sweep keeps hitch snaps at 0.
+- Packet fuzzing with seed 49 covers malformed, truncated, oversized, replayed and out-of-order traffic. The parser does not throw, and guests still cannot rewrite host world time.
+- Time, weather, Teimo orders, Fleetari repair, inspection, police checkpoints and fines stay host-owned. Hunger, thirst, fatigue, stress, urine, dirt and drunk now sync per player and never overwrite another player's body. Money stays on the wallet.
+- A host save while a guest is carrying, bolting or sitting in a car keeps one item, one vehicle and the same bolt stage.
+- Walk, run, crouch, steering, drinking, smoking and head look blend under 150-300 ms lag with flat GC.
+- Four-player upload stayed at 14.84 KB/s. Worst frame stayed inside the same 1.3 ms band with 57344 B GC.
+- Everyone needs **0.9.42** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.41
 
 - A guest riding at 150-300 ms with loss keeps the camera and seat locked to the car. Headless passenger jitter stayed 0.000 through bumps, braking and sharp turns.
@@ -167,7 +177,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.41**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.42**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
