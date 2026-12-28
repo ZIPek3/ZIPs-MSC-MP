@@ -15,6 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
+## What's new in v0.9.33
+
+- Vanilla My Summer Car has no fishing rod. The cottage trap spawns `pike(itemx)` at runtime, and those late fish now join the item stream. Computer `Onki` objects stay excluded.
+- The snapshot bench uses warmup, median and p99 over several runs. Settled apply stays at 0 B.
+- Sharp turns, crash impulses, towing and passenger motion have snap checks under loss.
+- A crash mid-save restores one pike and the saved wallet. A guest spend at the save moment is charged once.
+- Everyone needs **0.9.33** for this release. If you already have the loader, close the game and reopen it to update automatically.
+
 ## What's new in v0.9.32
 
 - Carburator, battery, cassette and fish-trap binds now follow the live scene paths. Missing binds write once to `diag.log`.
@@ -88,7 +96,7 @@
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it, choose host or join, and click **Launch**. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load a matching co-op save. Friends accept the Steam invite, or join LAN with the host IPv4 and eight-digit code. On LAN, use **Copy** in the loader to put those details on the clipboard.
-5. Wait until the loader says **Ready** and shows **v0.9.32**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.33**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
