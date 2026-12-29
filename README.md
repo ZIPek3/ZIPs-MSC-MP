@@ -15,18 +15,16 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.55
+## What's new in v0.9.56
 
-- Restored the v0.9.52 launcher and in-game controls. This release keeps the v0.9.53 gameplay improvements.
-- Passing Suski or the hitchhiker no longer triggers vehicle speed correction. Reordered traffic updates cannot reverse a car on release.
-- World time, weather, job results and shop calls follow the host. Added position updates for Teimo, Fleetari and the Ventti opponent when their characters are active.
-- Late joiners receive more Satsuma tuning settings, including eight rocker clearances, camshaft gear angle and carburettor adjustments.
-- Delayed grabs from an earlier owner no longer wake dropped or consumed items on guests.
-- Vehicle contact checks skip loose items, reducing work in busy scenes.
-- Remote movement catches up more smoothly after packet outages. Animation blending now follows elapsed time across different frame rates.
+- Teimo's shop hours, bar and store occupancy now follow the host. Shelf stock, purchases and the shared wallet stay idempotent. Cash-register checkout stays local so a remote update cannot charge twice.
+- Fleetari repair flags, inspection interval and stamp, phone order calls, Suski stage and drunk walker or Jokke poses follow the host.
+- All 188 scanned Satsuma part IDs keep one copy through grab, throw, attach, detach, bolt changes and rejoin. Beer cases, sausages and tools keep distinct copies under competing grabs.
+- Sauna, fishing, Ventti bets, sewage, firewood and rally results stay aligned after join. Job money still follows the host wallet.
+- Headless four-player ticks stayed under 1 ms after warmup. The six-hour soak stayed flat. Recovery now covers 40% packet loss and 500 ms jitter.
 - Use **F10** for logging and **F11** to create a report.
 
-- Everyone needs **0.9.55**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Everyone needs **0.9.56**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -36,7 +34,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. The host invites through Steam and the friend accepts in the Steam overlay. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.55**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.56**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
