@@ -22,10 +22,6 @@
 - A live Host LAN session from the new launcher accepted a headless guest. Host and guest field, body and world hashes matched, and the save folder hash stayed unchanged.
 - Everyone needs **0.9.64**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
-<p align="center">
-  <img src="assets/launcher.png" alt="ZIP MP launcher" width="720">
-</p>
-
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
 ## Getting started
