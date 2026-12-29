@@ -15,14 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.57
+## What's new in v0.9.58
 
-- Host Steam, then copy the 6-character join code from the loader. Friends paste that code and join from the same window.
-- Steam invites still work. Accepting an invite or **Join game** opens the loader with the lobby and joins automatically. The host can also press **Invite** after the game is running.
-- Join errors stay in the loader: bad or expired code, host offline, lobby full, version mismatch with both builds named, and Steam not running. LAN remains the fallback.
+- A late joiner now receives the host clock, day, rain, fog, shop hours, stock, phone calls, mailbox and bills in the join snapshot.
+- Sauna steam and stove heat, fishing catch counts, Ventti cards and bets, sewage and firewood progress, and rally start, checkpoints and results follow the host.
+- Catch, job and Ventti payouts stay on the host wallet, so a leave or rejoin cannot pay twice. If the host leaves mid-activity, guests keep the last host state.
 - Use **F10** for logging and **F11** to create a report.
 
-- Everyone needs **0.9.57**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Everyone needs **0.9.58**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -32,7 +32,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. After the host is in the world, press **Copy** and send the 6-character join code, or invite through Steam. The friend pastes the code on **Join Steam**, or accepts the Steam invite. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.57**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.58**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
