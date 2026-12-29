@@ -15,14 +15,16 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.63
+## What's new in v0.9.64
 
-- A live host unbolted and rebolted one Satsuma bolt and bought one shop beer while a headless guest was connected. The guest saw each change, and host and guest field, body and world hashes matched afterwards.
-- Same-scene FPS was 58.9 with ZIP MP unloaded, 57.2 with the mod hosting alone, and about 55 with a guest connected. The 3.3 s load hitch was the game's own world load. ZIP MP work on that frame stayed under 50 ms, and the first session frame stayed under 100 ms.
-- Inactive combine, Kekmet trailer, PhoneLogic ring and Clouds weather names now bind from the real scene. Missing tightness, fog density, PUB and PlayerDeath stay optional. Leftover WreckMP files warn in the loader and do not stop hosting.
-- Use **F10** for logging and **F11** to create a report.
+- The standalone launcher has a new purple and black layout: Play, Join, Settings and Folders, with player name, recent sessions, Host Steam, Host LAN, Join Steam, Join LAN, Copy, Invite and Launch.
+- Settings stay mod-only. The game graphics options are never changed from this window.
+- A live Host LAN session from the new launcher accepted a headless guest. Host and guest field, body and world hashes matched, and the save folder hash stayed unchanged.
+- Everyone needs **0.9.64**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
-- Everyone needs **0.9.63**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+<p align="center">
+  <img src="assets/launcher.png" alt="ZIP MP launcher" width="720">
+</p>
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -32,7 +34,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. After the host is in the world, press **Copy** and send the 6-character join code, or invite through Steam. The friend pastes the code on **Join Steam**, or accepts the Steam invite. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.63**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.64**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
