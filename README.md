@@ -15,12 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.51
+## What's new in v0.9.52
 
-- Fixed a catch-up limit that let fast cars fall behind and then jump after a network outage.
-- A part that comes off again drops its previous owner. A moved or reactivated object keeps one network identity.
-- Interrupted checkpoint imports now restore the previous set of files, including files that were absent before the import.
-- Everyone needs **0.9.51**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Repeated and predictable vehicle states use shorter updates. The receiver checks the exact snapshot the sender used.
+- Steam packets stay with the right friend when several players connect. Joining allows more time for the host to load. Steam invites can wait while a join is in progress.
+- Press **6** near a stopped car to ride. The host resolves competing claims for the same passenger seat. Wait for the car to stop before leaving.
+- **F11** exports the current session. **Create report** keeps the last saved session summary. Reports filter out free text and include packet loss, frame times and sync counters.
+
+- Everyone needs **0.9.52**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -30,7 +32,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. The host invites through Steam and the friend accepts in the Steam overlay. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.51**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.52**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
@@ -66,7 +68,7 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 - If distant objects behave incorrectly, turn off **Far object sleep** and compare the same route. If physics differs, try matching mod lists and removing other physics optimizers.
 - Story triggers, individual payouts, AI decisions and third-party mod items can differ. Let the host handle irreversible mission steps. Stop before saving if worlds disagree.
 - For a connection issue, start Steam and sign in, match versions, and disable any other multiplayer preloader. LAN host needs UDP port 28761 allowed on private networks. If the loader cannot find the game, pick the Steam library folder that contains `mysummercar.exe`. For a missing object, compare `%LOCALAPPDATA%\ZipMP\bindings.log` on both PCs.
-- For a bug report, enable **F10**, reproduce the problem, then press **F11** in the game or **Create report** in the loader. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
+- For a bug report, enable **F10**, reproduce the problem, then press **F11** in the game or end the session and use **Create report** in the loader. Review the exported archive before sharing. Include the game version, who was hosting and what each player saw. Do not attach saves or private invite codes.
 
 ## Verification
 
