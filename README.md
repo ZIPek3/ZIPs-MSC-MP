@@ -13,28 +13,33 @@
 </p>
 
 > [!IMPORTANT]
-> Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
+> Live play across separate PCs still needs testing. A single-PC Start, in-game host and guest-by-code check passed. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.64
+## What's new in v0.9.65
 
-- The standalone launcher has a new purple and black layout: Play, Join, Settings and Folders, with player name, recent sessions, Host Steam, Host LAN, Join Steam, Join LAN, Copy, Invite and Launch.
-- Settings stay mod-only. The game graphics options are never changed from this window.
-- A live Host LAN session from the new launcher accepted a headless guest. Host and guest field, body and world hashes matched, and the save folder hash stayed unchanged.
-- Everyone needs **0.9.64**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- The launcher now has a simple **Start** button. It installs ZIP MP and opens My Summer Car.
+- On the main menu, open the purple **ZIP MP** option to host Steam or LAN, join by code, copy the join code, accept a Steam invite, and set your player name.
+- Bad codes, a missing host, a version mismatch and Steam not running are shown in plain English inside the game.
+- The launcher keeps Start, updates and the mod-only settings. Game graphics options stay untouched.
+- Everyone needs **0.9.65**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
-These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
+<p align="center">
+  <img src="assets/launcher.png" alt="ZIP MP launcher" width="720">
+</p>
+
+These fixes passed single-PC tests, including Start, the in-game ZIP MP menu, LAN host, copy, CONTINUE and a guest joining by code. Live co-op on separate PCs still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
 ## Getting started
 
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
-3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
-4. Load matching co-op saves. After the host is in the world, press **Copy** and send the 6-character join code, or invite through Steam. The friend pastes the code on **Join Steam**, or accepts the Steam invite. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.64**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+3. In the loader, press **Start**. The game opens with ZIP MP loaded.
+4. On the main menu, open **ZIP MP**. The host chooses **Host Steam** or **Host LAN**, then **Copy** and sends the join code. The friend chooses **Join by code**, or **Accept invite** after a Steam invite. For LAN, copy the host IPv4 and eight-digit code.
+5. Both players load the matching co-op save with **CONTINUE**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
-Using 0.9.22 or earlier? Download this loader once. Future compatible updates load from this repository's latest stable release. Pressing **Launch** during a check queues launch. The loader verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. The loader installs the matching sync DLL when you press **Launch**.
+Using 0.9.22 or earlier? Download this loader once. Future compatible updates load from this repository's latest stable release. Pressing **Start** during a check queues Start. The loader verifies the download, its release signature and matching mod version. It caches one verified update under `%LOCALAPPDATA%\ZipMP`. Keep using the original shortcut. The loader installs the matching sync DLL when you press **Start**.
 
 If GitHub is unavailable, the launcher uses its verified cache or bundled build. If a newer DLL is already installed, reconnect instead of downgrading. Close and reopen the launcher on every PC after an update. The update signature is separate from Windows publisher certification. The Setup EXE has no Windows Authenticode certificate.
 
@@ -54,11 +59,11 @@ If GitHub is unavailable, the launcher uses its verified cache or bundled build.
 
 ## Save safety
 
-The launcher copies available solo world files into `%LOCALAPPDATA%\ZipMP\Coop` on first use. Always start co-op through **Launch**. The host controls the shared world and wallet. Each player's hunger, thirst and other needs stay local.
+The launcher copies available solo world files into `%LOCALAPPDATA%\ZipMP\Coop` on first use. Always start co-op through **Start**. The host controls the shared world and wallet. Each player's hunger, thirst and other needs stay local.
 
-The host sends a checkpoint containing saved progress, items and vehicle damage. Guests receive it in `%LOCALAPPDATA%\ZipMP\Received`. To use that checkpoint, close the game and choose **Import save** in the launcher. Confirm the file and restart through **Launch**. Import replaces the co-op world and backs up existing files in `%LOCALAPPDATA%\ZipMP\Backups`. Unsaved changes are absent from the checkpoint.
+The host sends a checkpoint containing saved progress, items and vehicle damage. Guests receive it in `%LOCALAPPDATA%\ZipMP\Received`. To use that checkpoint, close the game and choose **Import save** in the launcher. Confirm the file and restart through **Start**. Import replaces the co-op world and backs up existing files in `%LOCALAPPDATA%\ZipMP\Backups`. Unsaved changes are absent from the checkpoint.
 
-Guest writes use scratch storage. After being a guest, return to the main menu before hosting your own persistent world. **Uninstall** removes the mod DLL and leaves saves intact.
+Guest writes use scratch storage. After being a guest, return to the main menu before hosting your own persistent world. **Uninstall** removes the mod DLL and leaves saves intact. Host and join from the in-game ZIP MP menu after **Start**.
 
 ## Performance and troubleshooting
 
@@ -70,6 +75,6 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 
 ## Verification
 
-Single-PC checks cover local network sessions, simulated delay and packet loss, disconnects, scene fixtures, save routing, updater integrity and both package builds. Simulated sessions do not establish real driving FPS or guarantee desync-free play.
+Single-PC checks cover local network sessions, simulated delay and packet loss, disconnects, scene fixtures, save routing, updater integrity and both package builds. A live Start opened My Summer Car with ZIP MP loaded. The in-game menu hosted LAN, copied the join details, loaded CONTINUE and accepted a guest by code. The real save folder stayed unchanged after close. Simulated sessions and this single-PC run do not establish separate-PC driving FPS or guarantee desync-free play.
 
 Free community mod. Requires your own copy of My Summer Car. Unaffiliated with Amistech Games, MSCO or WreckMP.
