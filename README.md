@@ -15,16 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.56
+## What's new in v0.9.57
 
-- Teimo's shop hours, bar and store occupancy now follow the host. Shelf stock, purchases and the shared wallet stay idempotent. Cash-register checkout stays local so a remote update cannot charge twice.
-- Fleetari repair flags, inspection interval and stamp, phone order calls, Suski stage and drunk walker or Jokke poses follow the host.
-- All 188 scanned Satsuma part IDs keep one copy through grab, throw, attach, detach, bolt changes and rejoin. Beer cases, sausages and tools keep distinct copies under competing grabs.
-- Sauna, fishing, Ventti bets, sewage, firewood and rally results stay aligned after join. Job money still follows the host wallet.
-- Headless four-player ticks stayed under 1 ms after warmup. The six-hour soak stayed flat. Recovery now covers 40% packet loss and 500 ms jitter.
+- Host Steam, then copy the 6-character join code from the loader. Friends paste that code and join from the same window.
+- Steam invites still work. Accepting an invite or **Join game** opens the loader with the lobby and joins automatically. The host can also press **Invite** after the game is running.
+- Join errors stay in the loader: bad or expired code, host offline, lobby full, version mismatch with both builds named, and Steam not running. LAN remains the fallback.
 - Use **F10** for logging and **F11** to create a report.
 
-- Everyone needs **0.9.56**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Everyone needs **0.9.57**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -33,8 +31,8 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
-4. Load matching co-op saves. The host invites through Steam and the friend accepts in the Steam overlay. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.56**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+4. Load matching co-op saves. After the host is in the world, press **Copy** and send the 6-character join code, or invite through Steam. The friend pastes the code on **Join Steam**, or accepts the Steam invite. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
+5. Wait until the loader says **Ready** and shows **v0.9.57**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
