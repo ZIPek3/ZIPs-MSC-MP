@@ -15,14 +15,14 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.59
+## What's new in v0.9.60
 
-- Satsuma fuel type, gearbox ratios, alignment and ignition keys now follow the host, including after a rejoin.
-- Van, truck, tractor, moped, Ferndale, Ruscko and boat fuel tanks publish level and fuel type when those objects exist.
-- A four-player build and teardown soak keeps one state hash. Rejoin catch-up stayed under a few milliseconds in the headless fixture. The bad-network sweep now includes 300 ms jitter.
+- Remote walking now uses a larger adaptive buffer under heavy loss and jitter, so feet stay with the body.
+- Other players can see eat, sleep, pee, sauna, phone, jump, ladder and tool poses, plus crouch, run, drink, smoke and drunk sway.
+- Head look, seated steering and four-player action agreement stay in the existing pose packet. Avatar LOD remains a mod-only FPS helper.
 - Use **F10** for logging and **F11** to create a report.
 
-- Everyone needs **0.9.59**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Everyone needs **0.9.60**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -32,7 +32,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. After the host is in the world, press **Copy** and send the 6-character join code, or invite through Steam. The friend pastes the code on **Join Steam**, or accepts the Steam invite. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.59**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.60**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
