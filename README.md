@@ -15,14 +15,16 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.52
+## What's new in v0.9.53
 
-- Repeated and predictable vehicle states use shorter updates. The receiver checks the exact snapshot the sender used.
-- Steam packets stay with the right friend when several players connect. Joining allows more time for the host to load. Steam invites can wait while a join is in progress.
-- Press **6** near a stopped car to ride. The host resolves competing claims for the same passenger seat. Wait for the car to stop before leaving.
-- **F11** exports the current session. **Create report** keeps the last saved session summary. Reports filter out free text and include packet loss, frame times and sync counters.
+- World time, weather, job results and shop calls follow the host. Added position updates for Teimo, Fleetari and the Ventti opponent when their characters are active.
+- Late joiners receive more Satsuma tuning settings, including eight rocker clearances, camshaft gear angle and carburettor adjustments.
+- Delayed grabs from an earlier owner no longer wake dropped or consumed items on guests.
+- Vehicle contact checks skip loose items, reducing work in busy scenes.
+- Remote movement catches up more smoothly after packet outages. Animation blending now follows elapsed time across different frame rates.
+- The launcher and controls are unchanged. Use **F10** for logging and **F11** to create a report.
 
-- Everyone needs **0.9.52**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- Everyone needs **0.9.53**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
 
 These fixes passed single-PC tests. Live co-op still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -32,7 +34,7 @@ These fixes passed single-PC tests. Live co-op still needs verification. [Previo
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, choose **Host Steam**, **Join Steam**, **Host LAN** or **Join LAN**, then press **Launch**.
 4. Load matching co-op saves. The host invites through Steam and the friend accepts in the Steam overlay. For LAN, use **Copy** on the host to share the host IPv4, port and eight-digit code privately before the friend launches.
-5. Wait until the loader says **Ready** and shows **v0.9.52**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+5. Wait until the loader says **Ready** and shows **v0.9.53**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
