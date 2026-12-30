@@ -13,29 +13,25 @@
 </p>
 
 > [!IMPORTANT]
-> Live play across separate PCs still needs testing. A single-PC Play screen and guest-by-code check passed. Steam host on this PC was blocked because a leftover MSCO launcher was still holding the Steam game slot. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
+> Live play across separate PCs still needs testing. A single-PC Play screen and guest-by-code check passed. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.66
+## What's new in v0.9.67
 
-- The loader is a compact Play window with version, Steam status and updates.
-- On the main menu, press **PLAY**. **Host** creates a Steam lobby, shows a short join code and copies it. **Join** takes that code.
-- A Steam invite or friends-list **Join game** drops you straight in.
-- The session runs on the host PC through Steam lobby and Steam relay networking. No port forwarding and no ZIP MP game servers.
-- Everyone needs **0.9.66**. Close the game and reopen the standalone loader to update. New players can use [Setup](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe).
+- The standalone loader has Game, Settings and Folders tabs. Steam status, updates and warnings appear beside Play.
+- Choose **MULTIPLAYER** above **CONTINUE** to open the ZIP MP computer. Choose **HOST LOBBY** or enter a six-character code and press **JOIN**.
+- Hosting waits for Steam to register the code before copying it. If the clipboard is busy, use **COPY CODE**.
+- Fixed valid join codes being rejected because Steam hides the lobby owner until you join. The game now checks for a missing host after entry.
+- Everyone needs **0.9.67**. Close the game and reopen the standalone loader to update.
 
-<p align="center">
-  <img src="assets/launcher.png" alt="ZIP MP loader" width="720">
-</p>
-
-These fixes passed single-PC tests, including the compact loader, the in-game PLAY screen, CONTINUE and a guest joining by code. Live Steam host on this PC needs the leftover MSCO launcher closed first. Live co-op on separate PCs still needs verification. [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
+[Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
 ## Getting started
 
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, press **Play**. The game opens with ZIP MP loaded.
-4. On the main menu, press **PLAY**. The host chooses **Host** and sends the copied join code. The friend types that code and presses **JOIN**. A Steam **Invite to game** or friends-list **Join game** also works.
-5. Both players load the matching co-op save with **CONTINUE**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
+4. On the main menu, press **MULTIPLAYER**. The host chooses **HOST LOBBY** and sends the copied join code. The friend types that code and presses **JOIN**. A Steam **Invite to game** or friends-list **Join game** also works.
+5. Once connected, close the computer. Both players load the matching co-op save with **CONTINUE**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
 
@@ -63,7 +59,7 @@ The loader copies available solo world files into `%LOCALAPPDATA%\ZipMP\Coop` on
 
 The host sends a checkpoint containing saved progress, items and vehicle damage. Guests receive it in `%LOCALAPPDATA%\ZipMP\Received`. To use that checkpoint, close the game and choose **Import save** in the loader. Confirm the file and restart through **Play**. Import replaces the co-op world and backs up existing files in `%LOCALAPPDATA%\ZipMP\Backups`. Unsaved changes are absent from the checkpoint.
 
-Guest writes use scratch storage. After being a guest, return to the main menu before hosting your own persistent world. **Uninstall** removes the mod DLL and leaves saves intact. Host and join from **PLAY** on the main menu after **Play**.
+Guest writes use scratch storage. After being a guest, return to the main menu before hosting your own persistent world. **Uninstall** removes the mod DLL and leaves saves intact. Host and join from **MULTIPLAYER** on the main menu.
 
 ## Performance and troubleshooting
 
@@ -75,6 +71,6 @@ Guest writes use scratch storage. After being a guest, return to the main menu b
 
 ## Verification
 
-Single-PC checks cover local network sessions, simulated delay and packet loss, disconnects, scene fixtures, save routing, updater integrity and both package builds. A live launch opened My Summer Car with ZIP MP 0.9.66 loaded and showed the PLAY screen. CONTINUE loaded the co-op world and a guest joined by code. Steam host could not start on this PC while a leftover MSCO launcher still held the Steam game slot. The real save folder stayed unchanged after close. Simulated sessions and this single-PC run do not establish separate-PC driving FPS or guarantee desync-free play.
+A live Steam host created a four-player lobby and copied its code. A second process found the lobby through Steam. Guest membership was simulated. Single-PC checks cover local network sessions, simulated delay and packet loss, disconnects, scene fixtures, save routing, updater integrity and both package builds. Simulated sessions and this single-PC run do not establish separate-PC driving FPS or guarantee desync-free play.
 
 Free community mod. Requires your own copy of My Summer Car. Unaffiliated with Amistech Games, MSCO or WreckMP.
