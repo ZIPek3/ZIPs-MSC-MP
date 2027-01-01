@@ -15,15 +15,15 @@
 > [!IMPORTANT]
 > Live play across separate PCs still needs testing. A single-PC Play screen and guest-by-code check passed. Use a spare co-op world, back up your solo save and play with people you trust. The host automatically shares a copy of the last saved world with connected guests.
 
-## What's new in v0.9.70
+## What's new in v0.9.71
 
 - Name your lobby, set a limit of 2 to 4 players including yourself, pick privacy and select **HOST**.
 - **Public** appears in the server list for everyone on this build with a free slot. Anyone joining gets a copy of the co-op world.
 - **Friends** appears only to your Steam friends. Anyone you give the code to can also join.
-- **Private** stays off both lists. Only a code works, even for Steam friends. A Steam invite alone cannot start a private session.
+- **Private** stays off both lists. Select **Steam Invite** on the lobby computer or share your six-character code.
 - **Find Lobbies** searches lobby and host names. A star marks a friend. **Join by Code** accepts pasted codes with or without dashes.
-- Public codes have six characters. Friends and Private use 16. Keep the code between players you trust.
-- Everyone needs **0.9.70**. Close the game and reopen the loader to update.
+- All lobby codes have six characters. Keep the code between players you trust.
+- Everyone needs **0.9.71**. Close the game and reopen the loader to update.
 
 [Previous release notes](https://github.com/ZIPek3/ZIPs-MSC-MP/releases)
 
@@ -32,7 +32,7 @@
 1. Everyone needs the Steam edition of **My Summer Car** on Windows, the same game build and a working MSCLoader installation. This build targets MSCLoader 1.4.2.410. Disable WreckMP, MSCO and other multiplayer loaders before playing.
 2. Close the game. [Download the loader](https://github.com/ZIPek3/ZIPs-MSC-MP/releases/latest/download/ZIPs-MSC-MP-Setup.exe) and keep it somewhere convenient. Open it on both PCs and check both versions match. If prompted, select your game folder and the active MSCLoader **Mods** folder.
 3. In the loader, press **Play**. The game opens with ZIP MP loaded.
-4. Select **MULTIPLAYER** then **Host Lobby**. Choose a name, player limit and privacy, then **HOST**. Friends can use **Find Lobbies**, or paste the copied code into **Join by Code**. **Private** always needs a code. **Exit** keeps the lobby open. **Leave** disconnects.
+4. Select **MULTIPLAYER** then **Host Lobby**. Choose a name, player limit and privacy, then **HOST**. Choose **Steam Invite** or share the copied code. Guests accept the invite or open **Find Lobbies → Join by Code**. **Exit** keeps the lobby open. **Leave** disconnects.
 5. Once connected, close the computer. Both players load the matching co-op save with **CONTINUE**. Start on foot with empty hands. Try handing over an item, riding together, then changing drivers.
 
 ## Automatic updates
